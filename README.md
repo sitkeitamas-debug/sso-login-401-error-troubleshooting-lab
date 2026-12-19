@@ -2,7 +2,7 @@
 
 Ez a labor egy valós vállalati bejelentkezési (SSO / OIDC Authorization Code Flow) incidens anonimizált szimulációja. A cél annak bemutatása, hogyan különíti el egy L1/L2 Application Operations vagy Help Desk technikus a kliensoldali, hálózati és identitásszolgáltatói (IdP) hibákat egy `401 Unauthorized` válasz esetén.
 
-![Anonymized 401 Error Screenshot](assets/401-callback-demo.jpg)
+![Anonymized 401 Error Screenshot](assets/401-hiba.png)
 
 ## Incidens leírása (szimulált jegy)
 * **Érintett alkalmazás:** `portal.example-corp.local`
